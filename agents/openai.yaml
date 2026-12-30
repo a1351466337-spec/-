@@ -1,0 +1,13 @@
+interface:
+  display_name: 中文小说创作与精修
+  short_description: 中文网文、长篇小说的人物驱动创作、对白打磨与分轮审稿训练
+  default_prompt: 用 $fiction-workshop-zh 帮我写作或精修中文小说，优先检查人物选择、因果、对白和阅读节奏。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
